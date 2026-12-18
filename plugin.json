@@ -1,0 +1,17 @@
+{
+  "name": "prj-performance-review-calibration",
+  "displayName": "Conducting Bias-Checked Performance Reviews and Calibration Sessions (Đánh giá hiệu suất và điều phối phiên Calibration không thiên kiến)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/prj-performance-review-calibration",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Conducting Bias-Checked Performance Reviews and Calibration Sessions | Đánh giá hiệu suất và điều phối phiên Calibration không thiên kiến - Vận hành chu kỳ đánh giá hiệu suất dựa",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply prj-performance-review-calibration (Đánh giá hiệu suất và điều phối phiên Calibration không thiên kiến) to my current task",
+    "Validate inputs and checklist for prj-performance-review-calibration"
+  ]
+}
